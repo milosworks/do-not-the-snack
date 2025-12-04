@@ -1,0 +1,12 @@
+{
+    "required": true,
+    "minVersion": "0.8",
+    "package": "xyz.milosworks.donotthesnack.mixin",
+    "compatibilityLevel": "JAVA_21",
+    "mixins": [
+        "PokeSnackMixin"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}
